@@ -52,6 +52,35 @@
 | 23 | Potential changes in the distribution of dengue transmission under climate warming | Am J Trop Med Hyg | 🔒 | [DOI](https://doi.org/10.4269/ajtmh.1997.57.285) |
 | 24 | Climate variation drives dengue dynamics (Guangzhou, China) | PNAS | 🟡 | [DOI](https://doi.org/10.1073/pnas.1618558114) ｜ [PDF](https://www.pnas.org/doi/pdf/10.1073/pnas.1618558114) |
 
+## E. 2025–2026 新增文獻（2026-11 PubMed 重新檢索）
+
+> 檢索 112 筆 2025 年後候選、28 篇通過篩選，以下列出優先 20 篇。⭐ = 最優先（台灣／ENSO 明確／誘卵桶）。
+>
+> **PDF 狀態（2026-11-05）**：13 篇 🟢 已列入 `download_oa_pdfs.sh`，但 Europe PMC `?pdf=render` 對這批新論文全部回 HTTP 403，**目前沒有下載到 PDF**，需用瀏覽器從 PMC 連結手動存檔，檔名照腳本。文獻回顧的全文查核改用 PubMed connector 讀取 PMC 全文完成（見文獻回顧附錄 B）。
+
+| # | 論文 | 期刊 | 狀態 | DOI / 下載連結 |
+|---|------|------|------|----------------|
+| 25 | ⭐ A Large Dengue Outbreak in Taiwan, 2023: imported cases, serotype cocirculation, climate variability (Huang 2026) | Open Forum Infect Dis | 🟢 | [DOI](https://doi.org/10.1093/ofid/ofag070) ｜ [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12964117/) |
+| 26 | ⭐ Meteorological factors and mosquito vector density (ovitrap MOI), Shanghai 2018–2024 (Wang 2026) | Med Vet Entomol | 🔒 | [DOI](https://doi.org/10.1111/mve.70119) |
+| 27 | ⭐ Burden of ENSO-related dengue attributable to anthropogenic climate change (Li 2026) | Lancet Planet Health | 🔒 | [DOI](https://doi.org/10.1016/j.lanplh.2026.101454) |
+| 28 | ⭐ Rising dengue risk with increasing ENSO amplitude and teleconnections (Tian 2025) | Nat Commun | 🟢 | [DOI](https://doi.org/10.1038/s41467-025-63655-0) ｜ [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12480917/) |
+| 29 | ⭐ Climate drivers and winter constraints of dengue epidemics, Lao PDR (Houatthongkham 2026) | Infect Dis Poverty | 🟢 | [DOI](https://doi.org/10.1186/s40249-026-01438-5) ｜ [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13134311/) |
+| 30 | ⭐ Environmental and demographic determinants of *Ae. albopictus* seasonal activity, southern France (Taconet 2026) | PLoS Comput Biol | 🟢 | [DOI](https://doi.org/10.1371/journal.pcbi.1014799) ｜ [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13588507/) |
+| 31 | ⭐ Intelligent ARDL model for predicting dengue incidence in Taiwan cities (Yeh 2025) | Acta Trop | 🔒 | [DOI](https://doi.org/10.1016/j.actatropica.2025.107761) |
+| 32 | Climatic factors and *Ae. aegypti* immatures in drought years, NW Argentina (Mendoza 2026) | J Am Mosq Control Assoc | 🔒 | [DOI](https://doi.org/10.2987/25-7254) |
+| 33 | Climate-informed dengue prediction under changing monsoon, Kerala (Sophia 2026) | GeoHealth | 🟢 | [DOI](https://doi.org/10.1029/2026GH001893) ｜ [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13580351/) |
+| 34 | Dengue transmission heterogeneity across Indonesia (ENSO/IOD) (Djaafara 2026) | PLoS Negl Trop Dis | 🟢 | [DOI](https://doi.org/10.1371/journal.pntd.0014135) ｜ [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13004528/) |
+| 35 | Modeling the impact of ENSO on dengue outbreaks in Argentina 2018–2024 (Enet 2026) | Front Public Health | 🟢 | [DOI](https://doi.org/10.3389/fpubh.2026.1830837) ｜ [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13662023/) |
+| 36 | Longitudinal surveillance of *Ae. aegypti* in urban coastal Kenya (Osalla 2025) | Sci Rep | 🟢 | [DOI](https://doi.org/10.1038/s41598-025-05408-z) ｜ [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12216250/) |
+| 37 | Parental saturation deficit shapes survival/thermotolerance of *Ae. aegypti* eggs (Chakraborty 2026) | J Insect Physiol | 🟢 | [DOI](https://doi.org/10.1016/j.jinsphys.2026.104996) ｜ [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13525788/) |
+| 38 | Socio-hydro-epidemiological model: dengue vs water shortage vs adaptation (Mazzoleni 2026) | iScience | 🟢 | [DOI](https://doi.org/10.1016/j.isci.2026.116310) ｜ [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13264125/) |
+| 39 | Hydrological dynamics of a Mediterranean drain network & *Ae. albopictus* (Bellver-Arnau 2026) | J Environ Manage | 🔒 | [DOI](https://doi.org/10.1016/j.jenvman.2026.129890) |
+| 40 | Sea surface temperature in El Niño regions and dengue in Colombia: causal ML (Gutiérrez 2026) | PLOS Glob Public Health | 🟢 | [DOI](https://doi.org/10.1371/journal.pgph.0005796) ｜ [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12829929/) |
+| 41 | Cross-national prediction of imported dengue risk in Northeast Asia (Han 2026) | Trop Med Health | 🟢 | [DOI](https://doi.org/10.1186/s41182-026-01093-4) ｜ [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13647575/) |
+| 42 | Temperature and survival/development/longevity of *Ae. aegypti* & *Ae. albopictus*, Phnom Penh (Doeurk 2025) | Parasit Vectors | 🟢 | [DOI](https://doi.org/10.1186/s13071-025-06892-y) ｜ [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12382174/) |
+| 43 | Seasonal dynamics and environmental drivers of *Aedes* in urban Punjab, Pakistan (Hussain 2026) | Environ Entomol | 🔒 | [DOI](https://doi.org/10.1093/ee/nvag010) |
+| 44 | Semi-field spontaneous hatching and egg mortality of *Aedes*, NE Argentina (Lizuain 2026) | J Med Entomol | 🔒 | [DOI](https://doi.org/10.1093/jme/tjag050) |
+
 ---
 
 ## 統計

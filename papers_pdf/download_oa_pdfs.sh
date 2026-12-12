@@ -24,6 +24,20 @@ VIA_EPMC=(
   "18_Albopictus_rainfall_temp_model_IJERPH.pdf|PMC3709343"
   "22_Brisbane_rainwater_tanks_BiolInvasions.pdf|PMC8386157"
   "24_Guangzhou_climate_dengue_PNAS.pdf|PMC5224358"
+  # E. 2025–2026 新增
+  "25_Taiwan2023_dengue_outbreak_OFID.pdf|PMC12964117"
+  "28_ENSO_amplitude_dengue_NatCommun.pdf|PMC12480917"
+  "29_Laos_ONI_DMI_winter_dengue_IDP.pdf|PMC13134311"
+  "30_France_albopictus_ovitrap_PLoSCompBiol.pdf|PMC13588507"
+  "33_Kerala_monsoon_ENSO_dengue_GeoHealth.pdf|PMC13580351"
+  "34_Indonesia_ENSO_IOD_dengue_PLoSNTD.pdf|PMC13004528"
+  "35_Argentina_ENSO_dengue_FrontPublicHealth.pdf|PMC13662023"
+  "36_Kenya_aegypti_eggs_weather_SciRep.pdf|PMC12216250"
+  "37_aegypti_saturation_deficit_eggs_JInsectPhysiol.pdf|PMC13525788"
+  "38_drought_adaptation_dengue_model_iScience.pdf|PMC13264125"
+  "40_Colombia_NinoSST_causalML_PLOSGPH.pdf|PMC12829929"
+  "41_NEAsia_imported_dengue_ONI_TMH.pdf|PMC13647575"
+  "42_PhnomPenh_temperature_lifehistory_ParasitVectors.pdf|PMC12382174"
 )
 
 # 格式： 檔名|網址（出版社直連可用者）
@@ -41,6 +55,10 @@ ok=0; fail=0
 # 下載後驗證 MIME；非 PDF 一律刪除並計為失敗
 fetch() {
   local name="$1" url="$2"
+  if [ -f "$OUT/$name" ] && [ "$(file -b --mime-type "$OUT/$name")" = "application/pdf" ]; then
+    echo "✓ $name（已存在，略過）"
+    ok=$((ok+1)); return
+  fi
   echo "→ $name"
   if curl -fsSL --retry 3 -A "$UA" -H "Accept: application/pdf,*/*" "$url" -o "$OUT/$name" \
      && [ "$(file -b --mime-type "$OUT/$name")" = "application/pdf" ]; then
